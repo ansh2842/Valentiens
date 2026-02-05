@@ -1,0 +1,102 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For Naazu 💖</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ff4e8b, #ff8ccf);
+            font-family: 'Poppins', Arial, sans-serif;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            position: relative;
+            height: 150px;
+        }
+
+        button {
+            padding: 15px 35px;
+            font-size: 18px;
+            border: none;
+            border-radius: 40px;
+            cursor: pointer;
+        }
+
+        #yesBtn {
+            background-color: #2ecc71;
+            color: white;
+            margin-right: 20px;
+        }
+
+        #noBtn {
+            background-color: #e74c3c;
+            color: white;
+            position: absolute;
+        }
+
+        .message {
+            margin-top: 30px;
+            font-size: 1.8rem;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Will you be my Valentine, Naazu? 💘</h1>
+
+    <div class="buttons">
+        <button id="yesBtn">Yes 🫂💋</button>
+        <button id="noBtn">No 🙈</button>
+    </div>
+
+    <div class="message" id="message">
+        YAYYY!!! 🫂🫂🤩💋  
+        I knew it, Naazu 💖  
+        You just made my day ✨
+    </div>
+</div>
+
+<script>
+    const noBtn = document.getElementById("noBtn");
+    const yesBtn = document.getElementById("yesBtn");
+    const message = document.getElementById("message");
+
+    function moveNo() {
+        const x = Math.random() * (window.innerWidth - noBtn.offsetWidth);
+        const y = Math.random() * (window.innerHeight - noBtn.offsetHeight);
+        noBtn.style.left = x + "px";
+        noBtn.style.top = y + "px";
+    }
+
+    noBtn.addEventListener("mouseover", moveNo);
+    noBtn.addEventListener("touchstart", moveNo);
+
+    yesBtn.addEventListener("click", () => {
+        message.style.display = "block";
+    });
+</script>
+
+</body>
+</html>
